@@ -6,7 +6,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 
 // Replaced with project-provided Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyAr-sbTxoPRwwbCcmIMUJU8_KoUA1zcfjk",
+  apiKey: "****************",
   authDomain: "audiostimulator-mhtech.firebaseapp.com",
   projectId: "audiostimulator-mhtech",
   storageBucket: "audiostimulator-mhtech.firebasestorage.app",
